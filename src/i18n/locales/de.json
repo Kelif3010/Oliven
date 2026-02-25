@@ -1,0 +1,392 @@
+{
+  "nav": {
+    "home": "Home",
+    "story": "Unsere Geschichte",
+    "oliveOil": "Olivenöl & Essig",
+    "wines": "Weine",
+    "spirits": "Spirituosen & Liköre",
+    "gifts": "Geschenksets",
+    "spices": "Gewürze",
+    "contact": "Kontakt"
+  },
+  "footer": {
+    "slogan": "Premium-Feinkost direkt aus Italien – mit Leidenschaft ausgewählt und zu Ihnen nach Hause gebracht.",
+    "productsTitle": "Sortiment",
+    "infoTitle": "Information",
+    "contactTitle": "Kontakt",
+    "imprint": "Impressum",
+    "privacy": "Datenschutz",
+    "copyright": "© {year} S&G Italia Gourmet. Alle Rechte vorbehalten."
+  },
+  "hero": {
+    "alt": "Italienischer Olivenhain im goldenen Sonnenlicht",
+    "title": "Genuss aus Leidenschaft – seit Generationen",
+    "subtitle": "Premium-Olivenöl & Feinkost direkt aus unserer Familie in Italien zu Ihnen nach Hause",
+    "buttonDiscover": "Sortiment entdecken"
+  },
+  "trustBanner": {
+    "item1": { "title": "100% Italien", "text": "Direkt vom Erzeuger" },
+    "item2": { "title": "Säuregehalt unter 0,41%", "text": "Zertifizierte Spitzenqualität" },
+    "item3": { "title": "Schneller Versand", "text": "In 2–3 Werktagen bei Ihnen" },
+    "item4": { "title": "Natürlich rein", "text": "Frei von Konservierungsstoffen" }
+  },
+  "products": {
+    "aura": {
+      "name": "Aura",
+      "subtitle": "Natives Olivenöl Extra",
+      "description": "Ein intensives, unverwechselbares Olivenöl mit fruchtigem Aroma und pikant-elegantem Abgang. Die grüne Olivensorte Casaliva verleiht ihm seinen charakteristischen Geschmack nach Mandeln und Artischocken – ein Öl mit Persönlichkeit.",
+      "shortDescription": "Intensiv & fruchtig mit pikant-elegantem Abgang",
+      "origin": "100% Italien",
+      "pairings": "Salate, Fisch, rotes Fleisch, Antipasti",
+      "flavorNotes": "Mandeln und Artischocken",
+      "badges": ["Kaltgepresst", "Extra Vergine", "Casaliva"]
+    },
+    "vela": {
+      "name": "Vela",
+      "subtitle": "Natives Olivenöl Extra",
+      "description": "Ein leichtes, harmonisches Olivenöl mit intensivem Duft und vollem Olivenaroma. Die Leccino-Olive verleiht ihm eine zarte Gräsernote – ideal für alle, die ein delikates Öl ohne dominanten Geschmack bevorzugen.",
+      "shortDescription": "Leicht & harmonisch – der vielseitige Allrounder",
+      "origin": "100% Italien",
+      "pairings": "Universell – Salate, Pasta, Brot, Suppen, Fisch, Gemüse",
+      "flavorNotes": "Gräser, delikates Olivenaroma",
+      "badges": ["Kaltgepresst", "Extra Vergine", "Leccino"]
+    },
+    "olio-limone": {
+      "name": "Olio al Limone",
+      "subtitle": "Olivenöl mit Zitronenaroma",
+      "description": "Ein Dressing aus feinstem nativem Olivenöl extra mit natürlichem Zitronenaroma. Verleiht Salaten, Fisch und Meeresfrüchten eine frische, mediterrane Note.",
+      "shortDescription": "Frische Zitrusnote für mediterrane Gerichte",
+      "origin": "Italien",
+      "ingredients": "98% italienisches natives Olivenöl extra, 2% natürliches Zitronenaroma",
+      "pairings": "Salate, Fisch, Meeresfrüchte, gegrilltes Gemüse, Bruschetta",
+      "badges": ["Zitronenaroma"]
+    },
+    "balsamico-premium": {
+      "name": "Aceto Balsamico di Modena IGP",
+      "subtitle": "Premium",
+      "description": "Ein intensiver und dennoch feiner Balsamico aus Modena mit geschützter Herkunftsbezeichnung. Hergestellt ohne Verdickungsmittel oder Farbstoffe – purer, authentischer Genuss.",
+      "shortDescription": "Intensiv & fein – pur und authentisch",
+      "origin": "Modena, Italien",
+      "ingredients": "Eingekochter Traubenmost, Weinessig. Enthält Sulfite.",
+      "pairings": "Gegrilltes Gemüse, Salate, Antipasti",
+      "badges": ["IGP", "Ohne Zusätze"]
+    },
+    "balsamico-baladoro": {
+        "name": "Aceto Balsamico di Modena IGP",
+        "subtitle": "Baladoro Food Selection",
+        "description": "Authentische italienische Essigkunst aus der Region Modena. Überzeugt mit einer ausgewogenen Balance aus milder Säure und natürlicher Süße. Ein echter Allrounder.",
+        "shortDescription": "Ausgewogen süß-säuerlich mit Karamellnuance",
+        "origin": "Modena, Italien",
+        "pairings": "Blattsalate, Tomate-Mozzarella, Antipasti, Käseplatten, Desserts",
+        "badges": ["IGP"]
+    },
+    "zitrusessig": {
+        "name": "Aceto di Agrumi",
+        "subtitle": "Zitrusessig vom Gargano",
+        "description": "Ein handgefertigter Essig aus ausgewählten Zitrusfrüchten vom Gargano – ein echtes gastronomisches Meisterwerk.",
+        "shortDescription": "Handgefertigt aus Zitrusfrüchten des Gargano",
+        "origin": "Gargano, Apulien, Italien",
+        "pairings": "Salat, Fleisch, Fisch, Käse",
+        "badges": ["Handgefertigt"]
+    },
+    "amarone": {
+        "name": "Amarone della Valpolicella",
+        "description": "Ein kraftvoller, eleganter Rotwein nach der Appassimento-Methode. Tiefdunkel rubinrot mit Aromen von reifen Kirschen, Schokolade, Tabak und Vanille. Am Gaumen opulent, samtig und komplex.",
+        "shortDescription": "Kraftvoll & elegant – Appassimento aus Verona",
+        "origin": "Verona, Italien",
+        "grape": "Appassimento-Cuvée",
+        "wineType": "Rotwein, trocken",
+        "pairings": "Geschmortes Rind, Lamm, Wildgerichte, gereifter Hartkäse",
+        "servingTip": "Dekantieren: 1–2 Stunden. Temperatur: 16–18 °C"
+    },
+    "lugana": {
+        "name": "Lugana DOC",
+        "description": "Ein eleganter, frischer Weißwein vom Gardasee. Feine Aromen von Zitrusfrüchten, grünem Apfel und weißen Blüten. Ausgewogene Säure, mineralische Frische und harmonischer Abgang.",
+        "shortDescription": "Frisch & elegant vom Gardasee",
+        "origin": "Gargnano, Gardasee",
+        "grape": "Turbiana",
+        "wineType": "Weißwein, trocken",
+        "pairings": "Fisch, Meeresfrüchte, Antipasti, Pasta mit hellen Saucen",
+        "servingTip": "Temperatur: 8–10 °C"
+    },
+    "pinot-grigio": {
+        "name": "Garda Pinot Grigio",
+        "description": "Fein strukturierter Weißwein aus der Gardasee-Region. Frische, Klarheit und mediterrane Leichtigkeit. Duftet nach Birne, grünem Apfel und Zitrusfrüchten.",
+        "shortDescription": "Frisch & klar mit mediterraner Leichtigkeit",
+        "origin": "Gardasee, Italien",
+        "grape": "Pinot Grigio",
+        "wineType": "Weißwein, trocken",
+        "pairings": "Antipasti, Fisch, leichte Pasta, Geflügel",
+        "servingTip": "Temperatur: 8–10 °C, gut gekühlt servieren"
+    },
+    "rosso-superiore": {
+        "name": "Rosso Superiore",
+        "description": "Kraftvoller, ausgewogener Rotwein mit mediterranem Charakter. Dunkle Beeren, reife Kirschen, Gewürze und feine Röstaromen. Vollmundig, weich und harmonisch.",
+        "shortDescription": "Kraftvoll & ausgewogen – mediterraner Charakter",
+        "origin": "Gargnano, Gardasee",
+        "wineType": "Rotwein, trocken",
+        "pairings": "Rind, Lamm, Wild, Pasta mit kräftigen Saucen, Pizza",
+        "servingTip": "Dekantieren: 20–30 Minuten. Temperatur: 16–18 °C"
+    },
+    "chiaretto": {
+        "name": "Chiaretto",
+        "subtitle": "Riviera del Garda Classico",
+        "discountNote": "Ab 6 Flaschen",
+        "description": "Ein Rosé wie ein Sommerabend am Gardasee: klar, elegant und voller mediterraner Frische. Erdbeere, rosa Grapefruit und Hagebutte, begleitet von mediterranen Kräutern.",
+        "shortDescription": "Elegant & frisch – Rosé vom Gardasee",
+        "origin": "Gardasee-Westufer",
+        "grape": "Groppello, Barbera, Sangiovese, Marzemino",
+        "wineType": "Roséwein, trocken",
+        "pairings": "Antipasti, gegrillter Fisch, Meeresfrüchte, Pizza Margherita",
+        "servingTip": "Temperatur: 10–12 °C"
+    },
+    "grappa": {
+        "name": "Grappa di Moscato Barricata",
+        "description": "Aus sorgfältig ausgewähltem Traubentrester nach klassischer Methode destilliert und in Holzfässern gereift. Bernsteinfarbene Tönung, weicher, runder Geschmack mit feiner Holznote.",
+        "shortDescription": "Fassgereifte Grappa – weich & rund",
+        "origin": "Italien",
+        "servingTip": "Als Digestif nach dem Essen"
+    },
+    "gin-bluedream": {
+        "name": "Gin Bluedream",
+        "subtitle": "Premium Mediterranean Gin",
+        "description": "Ein moderner Premium-Gin mit feinem Wacholder, lebendigen Zitrusnoten und subtilen floralen Akzenten. Die natürliche blaugrüne Farbe verwandelt sich mit Tonic Water von Blau über Lila zu Rosa.",
+        "shortDescription": "Farbwechsel-Gin mit mediterranem Charakter",
+        "origin": "Italien",
+        "servingTip": "Klassischer Gin Tonic mit Zitronenzeste oder Rosmarin"
+    },
+    "limoncello": {
+        "name": "Limoncello del Gargano",
+        "description": "Frisch, duftend und voller mediterraner Lebensfreude. Jeder Schluck fängt die Vitalität sonnengereifter Zitronen ein.",
+        "shortDescription": "Mediterraner Zitrusgenuss – sonnengereift",
+        "origin": "Gargano, Italien",
+        "servingTip": "Streng kalt servieren"
+    },
+    "creme-caffe": {
+        "name": "Crème Caffè",
+        "subtitle": "Kaffeelikör",
+        "description": "Ein süßer, intensiver Likör mit cremiger, samtiger Textur. Pur ein Genuss, aber auch hervorragend zu Desserts oder über Vanilleeis.",
+        "shortDescription": "Cremig-samtiger Kaffeegenuss",
+        "origin": "Italien",
+        "servingTip": "Streng kalt servieren"
+    },
+    "arancia-cannella": {
+        "name": "Arancia e Cannella",
+        "subtitle": "Orangen-Zimt-Likör",
+        "description": "Der frische Zitrusgeschmack apulischer Orangen trifft auf den süßen, würzigen Charakter von Zimt. Passt ausgezeichnet zu Keksen oder Süßspeisen.",
+        "shortDescription": "Orange trifft Zimt – raffiniert & würzig",
+        "origin": "Apulien, Italien"
+    },
+    "amaro": {
+        "name": "Amaro del Gargano",
+        "subtitle": "Kräuterlikör",
+        "description": "Der authentische Geschmack des Gargano. Einzigartiges Gleichgewicht aus lokalen Kräutern und Zitrusfrüchten – ein geschichtsträchtiges Geschmackserlebnis.",
+        "shortDescription": "Kräuter & Zitrus aus dem Gargano",
+        "origin": "Gargano, Italien"
+    },
+    "liquirizia": {
+        "name": "Liquirizia",
+        "subtitle": "Süßholzlikör",
+        "description": "Hergestellt mit reinem Süßholzwurzelpulver. Dunkelbraune, fast schwarze Farbe, kräftiger Duft und ein süßer, weicher Geschmack.",
+        "shortDescription": "Intensiver Süßholzgenuss – dunkel & süß",
+        "origin": "Italien",
+        "servingTip": "Kalt servieren"
+    },
+    "rosenlikoer": {
+        "name": "Liquore alle Rose",
+        "subtitle": "Rosenlikör",
+        "description": "Weiche Cremigkeit, kombiniert mit dem zarten Duft von Rosenblättern – ein einzigartiger, raffinierter Genuss.",
+        "shortDescription": "Zart & raffiniert mit Rosenblüten",
+        "origin": "Italien"
+    },
+    "johannisbrot": {
+        "name": "Li Cuor di Carrubo",
+        "subtitle": "Johannisbrotlikör",
+        "description": "Reichhaltiger, natürlich süßer Geschmack mit Noten von Schokolade und Vanille. Erobert mit seiner Originalität jeden Gaumen.",
+        "shortDescription": "Schokolade & Vanille – natürlich süß",
+        "origin": "Italien"
+    }
+  },
+  "giftsets": {
+    "olivenoel-duo": {
+        "name": "Olivenöl-Duo",
+        "subtitle": "Aura + Vela (je 500 ml)",
+        "occasions": ["Geburtstag", "Weihnachten", "Muttertag"]
+    },
+    "mediterrane-genussbox": {
+        "name": "Mediterrane Genussbox",
+        "subtitle": "Olivenöl Aura 500 ml + Balsamico 250 ml + Zitrusessig 200 ml",
+        "occasions": ["Geburtstag", "Firmenpräsent", "Weihnachten"]
+    },
+    "dolce-vita": {
+        "name": "Dolce Vita",
+        "subtitle": "Limoncello + Crème Caffè + Arancia e Cannella",
+        "occasions": ["Geburtstag", "Hochzeit", "Vatertag"]
+    },
+    "italienischer-abend": {
+        "name": "Italienischer Abend für Zwei",
+        "subtitle": "1 Flasche Wein + Olivenöl + Balsamico",
+        "occasions": ["Hochzeit", "Valentinstag", "Geburtstag"]
+    },
+    "grande-selezione": {
+        "name": "La Grande Selezione",
+        "subtitle": "Premium-Box mit ausgewählten Spezialitäten",
+        "occasions": ["Weihnachten", "Firmenpräsent", "Hochzeit"]
+    }
+  },
+  "bestseller": {
+    "title": "Unsere Bestseller",
+    "subtitle": "Die beliebtesten Produkte unserer Kunden – handverlesen und direkt aus Italien",
+    "button": "Details"
+  },
+  "storySection": {
+    "title": "Unsere Wurzeln, euer Genuss",
+    "text1": "Als italienische Familie tragen wir die Liebe zu gutem Essen in uns. Was für andere Delikatessen sind, ist für uns Alltag – und genau diese Qualität möchten wir mit Ihnen teilen.",
+    "text2": "Wir bringen die besten Produkte unserer Heimat direkt zu Ihnen – ohne Umwege, ohne Kompromisse. Jedes Produkt wird persönlich ausgewählt und geprüft, bevor es den Weg nach Deutschland antritt.",
+    "button": "Unsere ganze Geschichte lesen",
+    "imageAlt": "Olivenernte in Italien – Handarbeit und Tradition"
+  },
+  "process": {
+    "subtitle": "Vom Baum in die Flasche",
+    "title": "Wie unser Olivenöl entsteht",
+    "stepLabel": "Schritt",
+    "step1": { "title": "Pflege", "description": "Jeder Baum wird das ganze Jahr liebevoll gepflegt – im Einklang mit ökologischem Landbau" },
+    "step2": { "title": "Ernte", "description": "Ab Ende September, handverlesen und sofort in durchbohrten Kisten zur Mühle transportiert" },
+    "step3": { "title": "Kaltpressung", "description": "Innerhalb von 12–24 Stunden nach der Ernte, streng unter 27 °C im 2-Phasen-Zyklus" },
+    "step4": { "title": "Auswahl & Abfüllung", "description": "Nur die besten Chargen werden gefiltert, gelagert und in Flaschen abgefüllt" }
+  },
+  "testimonials": {
+    "subtitle": "Kundenstimmen",
+    "title": "Was unsere Kunden sagen",
+    "item1": { "name": "Markus W.", "text": "Das beste Olivenöl, das ich je probiert habe. Man schmeckt sofort den Unterschied zu Supermarktware. Absolut empfehlenswert!" },
+    "item2": { "name": "Claudia B.", "text": "Die Qualität ist herausragend und der persönliche Kontakt mit der Familie macht das Einkaufen zu einem besonderen Erlebnis." },
+    "item3": { "name": "Stefan K.", "text": "Seit ich das Olivenöl Aura für meine Salate verwende, mag ich kein anderes mehr. Der fruchtige Geschmack ist unvergleichlich." }
+  },
+  "wineSpiritsTeaser": {
+    "winesTitle": "Unsere Weine",
+    "winesSubtitle": "Vom Amarone bis zum Lugana – direkt vom Gardasee",
+    "spiritsTitle": "Spirituosen & Liköre",
+    "spiritsSubtitle": "Limoncello, Grappa, Gin & mehr aus dem Herzen Italiens",
+    "button": "Entdecken",
+    "winesAlt": "Italienische Weinlandschaft am Gardasee",
+    "spiritsAlt": "Handwerkliche italienische Spirituosen"
+  },
+  "recipeTeaser": {
+    "subtitle": "Rezept des Monats",
+    "title": "Inspiration aus der italienischen Küche",
+    "text": "Bruschetta Classica mit frischen Tomaten, Basilikum und einem großzügigen Schuss unseres Olivenöls Aura – einfach, authentisch und unwiderstehlich.",
+    "meta": "Zubereitungszeit: 15 Minuten · Für 4 Personen",
+    "button": "Alle Rezepte entdecken",
+    "imageAlt": "Bruschetta mit frischen Tomaten und Olivenöl"
+  },
+  "newsletter": {
+    "title": "Bleiben Sie auf dem Laufenden",
+    "text": "Erhalten Sie exklusive Rezepte, Angebote und Neuigkeiten – und sichern Sie sich 10 % auf Ihre erste Bestellung.",
+    "placeholder": "Ihre E-Mail-Adresse",
+    "button": "Anmelden",
+    "privacy": "Mit der Anmeldung stimmen Sie unserer Datenschutzerklärung zu."
+  },
+  "oliveOilPage": {
+    "heroTitle": "Olivenöl & Essig",
+    "heroText": "Unser Olivenöl extra vergine wird innerhalb von 12 bis 24 Stunden nach der Ernte kalt gepresst – streng unter 27 °C. Mit einem Säuregehalt von nur 0,38–0,41 % erhalten Sie ein Öl von außergewöhnlicher Reinheit und Qualität.",
+    "badge1": "✓ Kaltgepresst, extra vergine",
+    "badge2": "✓ Erhitzbar bis 180 °C",
+    "badge3": "✓ Säuregehalt: 0,38–0,41 %",
+    "badge4": "✓ Vegan & frei von Gentechnik",
+    "sectionOils": "Unsere Olivenöle",
+    "sectionVinegar": "Essig-Spezialitäten",
+    "pairings": "Passt perfekt zu:",
+    "ingredients": "Zutaten:",
+    "perLiter": "/Liter",
+    "heroAlt": "Olivenhain in goldenem Licht"
+  },
+  "winesPage": {
+    "heroTitle": "Unsere Weine",
+    "heroText": "Ausgewählte Weine direkt von italienischen Winzern – vom kraftvollen Amarone aus Verona bis zum frischen Lugana vom Gardasee. Jeder Wein erzählt die Geschichte seiner Herkunft.",
+    "vintage": "Jahrgang",
+    "grape": "Rebsorten:",
+    "pairings": "Passt perfekt zu:",
+    "serving": "Servierempfehlung:",
+    "perBottle": "pro Flasche",
+    "heroAlt": "Italienische Weinlandschaft am Gardasee"
+  },
+  "spiritsPage": {
+    "heroTitle": "Spirituosen & Liköre",
+    "heroText": "Handwerklich hergestellte Spirituosen und Liköre aus dem Herzen Italiens – vom klassischen Limoncello über aromatische Kräuterliköre bis hin zu einem mediterranen Premium-Gin.",
+    "serving": "Servierempfehlung:",
+    "perLiter": "/Liter",
+    "heroAlt": "Italienische Spirituosen und Liköre"
+  },
+  "giftsPage": {
+    "heroTitle": "Geschenksets",
+    "heroText": "Verschenken Sie ein Stück Italien – liebevoll zusammengestellte Geschenksets für jeden Anlass.",
+    "inquire": "Anfragen",
+    "customTitle": "Individuelles Geschenkset",
+    "customText": "Sie möchten ein individuelles Set zusammenstellen? Kontaktieren Sie uns – wir beraten Sie gerne persönlich.",
+    "customButton": "Jetzt anfragen",
+    "customEmailSubject": "Individuelles Geschenkset"
+  },
+  "storyPage": {
+    "heroTitle": "Unsere Geschichte",
+    "heroAlt": "Olivenernte in Italien",
+    "familyTitle": "Unsere Familie. Unsere Leidenschaft. Ihr Genuss.",
+    "text1": "S&G Italia Gourmet ist mehr als ein Unternehmen – es ist ein Stück unserer Familiengeschichte. Giuseppe Stanga wuchs in Italien auf, umgeben von Olivenhainen, Weinbergen und der Überzeugung, dass gutes Essen die Menschen zusammenbringt.",
+    "text2": "Was als einfache Tradition begann – das Pressen der eigenen Oliven, das Teilen von Wein und Öl mit Freunden und Nachbarn – wurde zur Mission: Die besten Produkte unserer italienischen Heimat direkt nach Deutschland zu bringen. Ohne Umwege, ohne Kompromisse.",
+    "text3": "Jedes Produkt in unserem Sortiment wird persönlich ausgewählt und geprüft. Wir kennen die Erzeuger, die Böden und die Methoden. Denn für uns zählt nicht die Masse, sondern die Qualität – genau so, wie wir es von zu Hause kennen.",
+    "quote": "Für uns ist jede Flasche ein Stück Heimat.",
+    "quoteAuthor": "— Giuseppe Stanga, Gründer",
+    "galleryAlt": "Impressionen aus Italien",
+    "qualityTitle": "Qualitätsversprechen",
+    "badge1": "Kaltgepresst unter 27 °C",
+    "badge2": "Säuregehalt 0,38–0,41 %",
+    "badge3": "Innerhalb 24h gepresst",
+    "badge4": "IGP-zertifiziert",
+    "badge5": "Frei von Zusätzen",
+    "badge6": "100 % Italien"
+  },
+  "contactPage": {
+    "heroTitle": "Kontakt",
+    "heroText": "Wir freuen uns auf Ihre Nachricht – ob Bestellung, Frage oder einfach nur ein \"Buongiorno\"!",
+    "emailLabel": "E-Mail",
+    "addressLabel": "Adresse",
+    "name": "Name",
+    "email": "E-Mail",
+    "subject": "Betreff",
+    "message": "Nachricht",
+    "send": "Nachricht senden"
+  },
+  "recipesPage": {
+    "heroTitle": "Rezepte & Magazin",
+    "heroText": "Inspiration, Wissen und Rezepte rund um die italienische Küche und unsere Produkte.",
+    "comingSoon": "Weitere Rezepte und Artikel folgen in Kürze. Melden Sie sich für unseren Newsletter an, um keine Neuigkeiten zu verpassen!",
+    "article1": { "title": "Wie erkenne ich gutes Olivenöl?", "category": "Olivenöl-Wissen", "time": "5 Min." },
+    "article2": { "title": "Was bedeutet Extra Vergine wirklich?", "category": "Olivenöl-Wissen", "time": "4 Min." },
+    "article3": { "title": "Die richtige Lagerung von Olivenöl", "category": "Olivenöl-Wissen", "time": "3 Min." },
+    "article4": { "title": "Bruschetta Classica", "category": "Vorspeisen", "time": "15 Min." },
+    "article5": { "title": "Pasta Aglio e Olio", "category": "Hauptgerichte", "time": "20 Min." },
+    "article6": { "title": "Welcher Wein passt zu welchem Gericht?", "category": "Wein-Wissen", "time": "6 Min." }
+  },
+  "spicesPage": {
+    "newBadge": "Neu im Sortiment",
+    "heroTitle": "Gewürze",
+    "heroText": "Authentische italienische Gewürzmischungen – handverlesen und perfekt abgestimmt für die echte cucina italiana. Jede Mischung vereinfacht die Zubereitung und bringt den Geschmack Italiens direkt auf Ihren Tisch.",
+    "priceLine": "Alle Gewürze: 100 g – 7,00 € (70,00 €/kg) · Kühl und trocken lagern",
+    "ingredientsLabel": "Zutaten",
+    "preparationLabel": "Zubereitung",
+    "tipSubtitle": "Unser Tipp",
+    "tipTitle": "Perfekte Kombination mit unserem Olivenöl",
+    "tipText": "Unsere Gewürzmischungen entfalten ihr volles Aroma in Verbindung mit einem hochwertigen nativen Olivenöl extra. Für beste Ergebnisse empfehlen wir unser Olivenöl Aura oder Vela.",
+    "categoryPasta": "Pasta",
+    "categorySalads": "Salate & Gemüse",
+    "categoryMeat": "Fleisch & Grill",
+    "categoryPizza": "Pizza & Brot"
+  },
+  "flavorProfile": {
+    "title": "Geschmacksprofil",
+    "intensity": "Intensität",
+    "fruitiness": "Fruchtigkeit",
+    "spiciness": "Schärfe/Pikanz",
+    "bitterness": "Bitterkeit",
+    "notes": "Geschmacksnoten:"
+  }
+}

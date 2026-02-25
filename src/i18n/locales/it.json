@@ -1,0 +1,392 @@
+{
+    "nav": {
+        "home": "Home",
+        "story": "La Nostra Storia",
+        "oliveOil": "Olio d'Oliva & Aceto",
+        "wines": "Vini",
+        "spirits": "Distillati & Liquori",
+        "gifts": "Set Regalo",
+        "spices": "Spezie",
+        "contact": "Contatti"
+    },
+    "footer": {
+        "slogan": "Specialità gastronomiche premium direttamente dall'Italia – selezionate con passione e portate a casa tua.",
+        "productsTitle": "Assortimento",
+        "infoTitle": "Informazioni",
+        "contactTitle": "Contatti",
+        "imprint": "Impressum",
+        "privacy": "Politica sulla Privacy",
+        "copyright": "© {year} S&G Italia Gourmet. Tutti i diritti riservati."
+    },
+    "hero": {
+        "alt": "Uliveto italiano nella luce dorata del sole",
+        "title": "Gusto per Passione – Da Generazioni",
+        "subtitle": "Olio d'oliva premium & specialità direttamente dalla nostra famiglia in Italia a casa tua",
+        "buttonDiscover": "Scopri l'Assortimento"
+    },
+    "trustBanner": {
+        "item1": { "title": "100% Italiano", "text": "Direttamente dal produttore" },
+        "item2": { "title": "Acidità inferiore a 0,41%", "text": "Qualità superiore certificata" },
+        "item3": { "title": "Spedizione Veloce", "text": "A casa tua in 2-3 giorni lavorativi" },
+        "item4": { "title": "Naturalmente Puro", "text": "Senza conservanti" }
+    },
+    "products": {
+        "aura": {
+            "name": "Aura",
+            "subtitle": "Olio Extra Vergine di Oliva",
+            "description": "Un olio d'oliva intenso e inconfondibile con un aroma fruttato e un finale speziato ed elegante. La varietà di oliva verde Casaliva gli conferisce il suo caratteristico sapore di mandorle e carciofi – un olio con personalità.",
+            "shortDescription": "Intenso e fruttato con un finale speziato-elegante",
+            "origin": "100% Italia",
+            "pairings": "Insalate, pesce, carne rossa, antipasti",
+            "flavorNotes": "Mandorle e carciofi",
+            "badges": ["Spremuto a freddo", "Extra Vergine", "Casaliva"]
+        },
+        "vela": {
+            "name": "Vela",
+            "subtitle": "Olio Extra Vergine di Oliva",
+            "description": "Un olio d'oliva leggero e armonioso, dal profumo intenso e dal pieno aroma di oliva. L'oliva Leccino gli conferisce una delicata nota erbacea – ideale per chi preferisce un olio delicato senza un sapore dominante.",
+            "shortDescription": "Leggero e armonioso – il versatile tuttofare",
+            "origin": "100% Italia",
+            "pairings": "Universale – insalate, pasta, pane, zuppe, pesce, verdure",
+            "flavorNotes": "Erbe, aroma delicato di oliva",
+            "badges": ["Spremuto a freddo", "Extra Vergine", "Leccino"]
+        },
+        "olio-limone": {
+            "name": "Olio al Limone",
+            "subtitle": "Olio d'Oliva al Limone",
+            "description": "Un condimento a base del miglior olio extra vergine di oliva con aroma naturale di limone. Dona a insalate, pesce e frutti di mare una nota fresca e mediterranea.",
+            "shortDescription": "Nota fresca di agrumi per piatti mediterranei",
+            "origin": "Italia",
+            "ingredients": "98% olio extra vergine di oliva italiano, 2% aroma naturale di limone",
+            "pairings": "Insalate, pesce, frutti di mare, verdure grigliate, bruschetta",
+            "badges": ["Aroma di Limone"]
+        },
+        "balsamico-premium": {
+            "name": "Aceto Balsamico di Modena IGP",
+            "subtitle": "Premium",
+            "description": "Un aceto balsamico di Modena intenso ma raffinato, a indicazione geografica protetta. Prodotto senza addensanti né coloranti – un piacere puro e autentico.",
+            "shortDescription": "Intenso e raffinato – puro e autentico",
+            "origin": "Modena, Italia",
+            "ingredients": "Mosto d'uva cotto, aceto di vino. Contiene solfiti.",
+            "pairings": "Verdure grigliate, insalate, antipasti",
+            "badges": ["IGP", "Senza Additivi"]
+        },
+        "balsamico-baladoro": {
+            "name": "Aceto Balsamico di Modena IGP",
+            "subtitle": "Selezione Gastronomica Baladoro",
+            "description": "Autentica arte acetiera italiana dalla regione di Modena. Conquista con un equilibrio perfetto tra lieve acidità e dolcezza naturale. Un vero tuttofare.",
+            "shortDescription": "Equilibrato agrodolce con una sfumatura di caramello",
+            "origin": "Modena, Italia",
+            "pairings": "Insalate a foglia, pomodoro-mozzarella, antipasti, taglieri di formaggi, dessert",
+            "badges": ["IGP"]
+        },
+        "zitrusessig": {
+            "name": "Aceto di Agrumi",
+            "subtitle": "Aceto di agrumi del Gargano",
+            "description": "Un aceto artigianale prodotto con agrumi selezionati del Gargano – un vero capolavoro gastronomico.",
+            "shortDescription": "Prodotto artigianalmente con agrumi del Gargano",
+            "origin": "Gargano, Puglia, Italia",
+            "pairings": "Insalata, carne, pesce, formaggio",
+            "badges": ["Artigianale"]
+        },
+        "amarone": {
+            "name": "Amarone della Valpolicella",
+            "description": "Un vino rosso potente ed elegante prodotto con il metodo dell'Appassimento. Colore rosso rubino intenso con aromi di ciliegie mature, cioccolato, tabacco e vaniglia. Al palato è opulento, vellutato e complesso.",
+            "shortDescription": "Potente ed elegante – Appassimento da Verona",
+            "origin": "Verona, Italia",
+            "grape": "Appassimento-Cuvée",
+            "wineType": "Vino rosso, secco",
+            "pairings": "Manzo brasato, agnello, piatti di selvaggina, formaggio a pasta dura stagionato",
+            "servingTip": "Decantare: 1–2 ore. Temperatura: 16–18 °C"
+        },
+        "lugana": {
+            "name": "Lugana DOC",
+            "description": "Un vino bianco elegante e fresco del Lago di Garda. Aromi fini di agrumi, mela verde e fiori bianchi. Acidità equilibrata, freschezza minerale e un finale armonico.",
+            "shortDescription": "Fresco ed elegante dal Lago di Garda",
+            "origin": "Gargnano, Lago di Garda",
+            "grape": "Turbiana",
+            "wineType": "Vino bianco, secco",
+            "pairings": "Pesce, frutti di mare, antipasti, pasta con salse leggere",
+            "servingTip": "Temperatura: 8–10 °C"
+        },
+        "pinot-grigio": {
+            "name": "Garda Pinot Grigio",
+            "description": "Vino bianco finemente strutturato della regione del Lago di Garda. Freschezza, limpidezza e leggerezza mediterranea. Profuma di pera, mela verde e agrumi.",
+            "shortDescription": "Fresco e limpido con leggerezza mediterranea",
+            "origin": "Lago di Garda, Italia",
+            "grape": "Pinot Grigio",
+            "wineType": "Vino bianco, secco",
+            "pairings": "Antipasti, pesce, pasta leggera, pollame",
+            "servingTip": "Temperatura: 8–10 °C, servire ben freddo"
+        },
+        "rosso-superiore": {
+            "name": "Rosso Superiore",
+            "description": "Vino rosso potente ed equilibrato dal carattere mediterraneo. Frutti di bosco scuri, ciliegie mature, spezie e fini aromi tostati. Corposo, morbido e armonico.",
+            "shortDescription": "Potente ed equilibrato – carattere mediterraneo",
+            "origin": "Gargnano, Lago di Garda",
+            "wineType": "Vino rosso, secco",
+            "pairings": "Manzo, agnello, selvaggina, pasta con sughi robusti, pizza",
+            "servingTip": "Decantare: 20–30 minuti. Temperatura: 16–18 °C"
+        },
+        "chiaretto": {
+            "name": "Chiaretto",
+            "subtitle": "Riviera del Garda Classico",
+            "discountNote": "Da 6 bottiglie",
+            "description": "Un rosé come una serata estiva sul Lago di Garda: limpido, elegante e pieno di freschezza mediterranea. Fragola, pompelmo rosa e rosa canina, accompagnati da erbe mediterranee.",
+            "shortDescription": "Elegante e fresco – Rosé dal Lago di Garda",
+            "origin": "Sponda occidentale del Lago di Garda",
+            "grape": "Groppello, Barbera, Sangiovese, Marzemino",
+            "wineType": "Vino rosato, secco",
+            "pairings": "Antipasti, pesce alla griglia, frutti di mare, Pizza Margherita",
+            "servingTip": "Temperatura: 10–12 °C"
+        },
+        "grappa": {
+            "name": "Grappa di Moscato Barricata",
+            "description": "Distillata da vinacce accuratamente selezionate con metodo classico e invecchiata in botti di legno. Tonalità ambrata, gusto morbido e rotondo con una fine nota legnosa.",
+            "shortDescription": "Grappa invecchiata in botte – morbida e rotonda",
+            "origin": "Italia",
+            "servingTip": "Come digestivo dopo pasto"
+        },
+        "gin-bluedream": {
+            "name": "Gin Bluedream",
+            "subtitle": "Premium Mediterranean Gin",
+            "description": "Un gin premium moderno con ginepro fine, note agrumate vivaci e sottili accenti floreali. Il colore naturale blu-verde si trasforma con l'acqua tonica da blu a viola a rosa.",
+            "shortDescription": "Gin che cambia colore con un carattere mediterraneo",
+            "origin": "Italia",
+            "servingTip": "Gin tonic classico con scorza di limone o rosmarino"
+        },
+        "limoncello": {
+            "name": "Limoncello del Gargano",
+            "description": "Fresco, profumato e pieno di gioia di vivere mediterranea. Ogni sorso cattura la vitalità dei limoni maturati al sole.",
+            "shortDescription": "Delizia agrumata mediterranea – maturata al sole",
+            "origin": "Gargano, Italia",
+            "servingTip": "Servire rigorosamente freddo"
+        },
+        "creme-caffe": {
+            "name": "Crème Caffè",
+            "subtitle": "Liquore al Caffè",
+            "description": "Un liquore dolce e intenso dalla consistenza cremosa e vellutata. Un piacere da solo, ma ottimo anche con i dessert o sul gelato alla vaniglia.",
+            "shortDescription": "Piacere del caffè cremoso e vellutato",
+            "origin": "Italia",
+            "servingTip": "Servire rigorosamente freddo"
+        },
+        "arancia-cannella": {
+            "name": "Arancia e Cannella",
+            "subtitle": "Liquore all'Arancia e Cannella",
+            "description": "Il gusto fresco degli agrumi delle arance pugliesi incontra il carattere dolce e speziato della cannella. Si abbina ottimamente a biscotti o dolci.",
+            "shortDescription": "L'arancia incontra la cannella – raffinato e speziato",
+            "origin": "Puglia, Italia"
+        },
+        "amaro": {
+            "name": "Amaro del Gargano",
+            "subtitle": "Liquore alle Erbe",
+            "description": "Il gusto autentico del Gargano. Un equilibrio unico di erbe locali e agrumi – un'esperienza di gusto ricca di storia.",
+            "shortDescription": "Erbe e agrumi dal Gargano",
+            "origin": "Gargano, Italia"
+        },
+        "liquirizia": {
+            "name": "Liquirizia",
+            "subtitle": "Liquore alla Liquirizia",
+            "description": "Prodotto con pura polvere di radice di liquirizia. Colore marrone scuro, quasi nero, profumo intenso e un sapore dolce e morbido.",
+            "shortDescription": "Intenso piacere della liquirizia – scuro e dolce",
+            "origin": "Italia",
+            "servingTip": "Servire freddo"
+        },
+        "rosenlikoer": {
+            "name": "Liquore alle Rose",
+            "subtitle": "Liquore alla Rosa",
+            "description": "Morbida cremosità unita al delicato profumo dei petali di rosa – un piacere unico e raffinato.",
+            "shortDescription": "Delicato e raffinato con petali di rosa",
+            "origin": "Italia"
+        },
+        "johannisbrot": {
+            "name": "Li Cuor di Carrubo",
+            "subtitle": "Liquore di Carruba",
+            "description": "Gusto ricco e naturalmente dolce con note di cioccolato e vaniglia. Conquista ogni palato con la sua originalità.",
+            "shortDescription": "Cioccolato e vaniglia – naturalmente dolce",
+            "origin": "Italia"
+        }
+    },
+    "giftsets": {
+        "olivenoel-duo": {
+            "name": "Duo di Olio d'Oliva",
+            "subtitle": "Aura + Vela (500 ml ciascuno)",
+            "occasions": ["Compleanno", "Natale", "Festa della Mamma"]
+        },
+        "mediterrane-genussbox": {
+            "name": "Box Gourmet Mediterraneo",
+            "subtitle": "Olio d'Oliva Aura 500 ml + Aceto Balsamico 250 ml + Aceto di Agrumi 200 ml",
+            "occasions": ["Compleanno", "Regalo Aziendale", "Natale"]
+        },
+        "dolce-vita": {
+            "name": "Dolce Vita",
+            "subtitle": "Limoncello + Crème Caffè + Arancia e Cannella",
+            "occasions": ["Compleanno", "Matrimonio", "Festa del Papà"]
+        },
+        "italienischer-abend": {
+            "name": "Serata Italiana per Due",
+            "subtitle": "1 Bottiglia di Vino + Olio d'Oliva + Aceto Balsamico",
+            "occasions": ["Matrimonio", "San Valentino", "Compleanno"]
+        },
+        "grande-selezione": {
+            "name": "La Grande Selezione",
+            "subtitle": "Box premium con specialità selezionate",
+            "occasions": ["Natale", "Regalo Aziendale", "Matrimonio"]
+        }
+    },
+    "bestseller": {
+        "title": "I Nostri Bestseller",
+        "subtitle": "I prodotti più amati dai nostri clienti – selezionati a mano e spediti direttamente dall'Italia",
+        "button": "Dettagli"
+    },
+    "storySection": {
+        "title": "Le Nostre Radici, il Vostro Piacere",
+        "text1": "Come famiglia italiana, portiamo in noi l'amore per il buon cibo. Ciò che per altri sono prelibatezze, per noi è quotidianità – ed è esattamente questa qualità che vogliamo condividere con voi.",
+        "text2": "Portiamo i migliori prodotti della nostra terra direttamente a voi – senza compromessi, senza intermediari. Ogni prodotto è selezionato e controllato personalmente prima di raggiungere la Germania.",
+        "button": "Leggi la Nostra Storia",
+        "imageAlt": "Raccolta delle olive in Italia – artigianato e tradizione"
+    },
+    "process": {
+        "subtitle": "Dall'Albero alla Bottiglia",
+        "title": "Come Viene Prodotto il Nostro Olio d'Oliva",
+        "stepLabel": "Fase",
+        "step1": { "title": "Cura", "description": "Ogni albero viene curato con amore tutto l'anno – in armonia con l'agricoltura ecologica" },
+        "step2": { "title": "Raccolta", "description": "Da fine settembre, raccolto a mano e immediatamente trasportato al frantoio in cassette forate" },
+        "step3": { "title": "Spremitura a Freddo", "description": "Entro 12–24 ore dal raccolto, rigorosamente sotto i 27 °C nel ciclo a 2 fasi" },
+        "step4": { "title": "Selezione & Imbottigliamento", "description": "Solo i migliori lotti vengono filtrati, conservati e imbottigliati" }
+    },
+    "testimonials": {
+        "subtitle": "Testimonianze",
+        "title": "Cosa Dicono i Nostri Clienti",
+        "item1": { "name": "Markus W.", "text": "Il miglior olio d'oliva che abbia mai assaggiato. Si nota subito la differenza rispetto ai prodotti del supermercato. Assolutamente consigliato!" },
+        "item2": { "name": "Claudia B.", "text": "La qualità è eccezionale e il contatto personale con la famiglia rende lo shopping un'esperienza davvero speciale." },
+        "item3": { "name": "Stefan K.", "text": "Da quando uso l'olio d'oliva Aura per le mie insalate, non voglio più nessun altro. Il sapore fruttato è incomparabile." }
+    },
+    "wineSpiritsTeaser": {
+        "winesTitle": "I Nostri Vini",
+        "winesSubtitle": "Dall'Amarone al Lugana – direttamente dal Lago di Garda",
+        "spiritsTitle": "Distillati & Liquori",
+        "spiritsSubtitle": "Limoncello, Grappa, Gin & altro dal cuore dell'Italia",
+        "button": "Scopri",
+        "winesAlt": "Paesaggio vinicolo italiano sul Lago di Garda",
+        "spiritsAlt": "Distillati italiani artigianali"
+    },
+    "recipeTeaser": {
+        "subtitle": "Ricetta del Mese",
+        "title": "Ispirazione dalla Cucina Italiana",
+        "text": "Bruschetta Classica con pomodori freschi, basilico e un generoso filo del nostro olio d'oliva Aura – semplice, autentico e irresistibile.",
+        "meta": "Tempo di preparazione: 15 minuti · Per 4 persone",
+        "button": "Scopri tutte le Ricette",
+        "imageAlt": "Bruschetta con pomodori freschi e olio d'oliva"
+    },
+    "newsletter": {
+        "title": "Rimani Aggiornato",
+        "text": "Ricevi ricette esclusive, offerte e novità – e ottieni il 10% di sconto sul primo ordine.",
+        "placeholder": "Il suo indirizzo email",
+        "button": "Iscriviti",
+        "privacy": "Iscrivendosi, accetti la nostra Informativa sulla Privacy."
+    },
+    "oliveOilPage": {
+        "heroTitle": "Olio d'Oliva & Aceto",
+        "heroText": "Il nostro olio extravergine d'oliva viene spremuto a freddo entro 12-24 ore dalla raccolta – rigorosamente sotto i 27 °C. Con un'acidità di soli 0,38–0,41%, si ottiene un olio di straordinaria purezza e qualità.",
+        "badge1": "✓ Spremuto a freddo, extravergine",
+        "badge2": "✓ Riscaldabile fino a 180 °C",
+        "badge3": "✓ Acidità: 0,38–0,41%",
+        "badge4": "✓ Vegano e senza OGM",
+        "sectionOils": "I Nostri Oli d'Oliva",
+        "sectionVinegar": "Specialità di Aceto",
+        "pairings": "Si abbina perfettamente a:",
+        "ingredients": "Ingredienti:",
+        "perLiter": "/Litro",
+        "heroAlt": "Uliveto nella luce dorata"
+    },
+    "winesPage": {
+        "heroTitle": "I Nostri Vini",
+        "heroText": "Vini selezionati direttamente dai produttori italiani – dall'Amarone potente di Verona al fresco Lugana del Lago di Garda. Ogni vino racconta la storia della sua origine.",
+        "vintage": "Annata",
+        "grape": "Vitigni:",
+        "pairings": "Si abbina perfettamente a:",
+        "serving": "Consiglio di servizio:",
+        "perBottle": "a bottiglia",
+        "heroAlt": "Paesaggio vinicolo italiano sul Lago di Garda"
+    },
+    "spiritsPage": {
+        "heroTitle": "Distillati & Liquori",
+        "heroText": "Distillati e liquori artigianali dal cuore dell'Italia – dal classico Limoncello ai liquori alle erbe aromatiche fino a un premium gin mediterraneo.",
+        "serving": "Consiglio di servizio:",
+        "perLiter": "/Litro",
+        "heroAlt": "Distillati e liquori italiani"
+    },
+    "giftsPage": {
+        "heroTitle": "Set Regalo",
+        "heroText": "Regala un pezzo d'Italia – set regalo amorevolmente composti per ogni occasione.",
+        "inquire": "Richiedi",
+        "customTitle": "Set Regalo Personalizzato",
+        "customText": "Vuole creare un set personalizzato? Contattateci – saremo felici di consigliarvi personalmente.",
+        "customButton": "Richiedi ora",
+        "customEmailSubject": "Set Regalo Personalizzato"
+    },
+    "storyPage": {
+        "heroTitle": "La Nostra Storia",
+        "heroAlt": "Raccolta delle olive in Italia",
+        "familyTitle": "La Nostra Famiglia. La Nostra Passione. Il Vostro Piacere.",
+        "text1": "S&G Italia Gourmet è più di un'azienda – è un pezzo della nostra storia familiare. Giuseppe Stanga è cresciuto in Italia, circondato da uliveti, vigneti e dalla convinzione che il buon cibo unisce le persone.",
+        "text2": "Quella che è iniziata come una semplice tradizione – la spremitura delle proprie olive, la condivisione di vino e olio con amici e vicini – è diventata una missione: portare i migliori prodotti della nostra terra italiana direttamente in Germania. Senza deviazioni, senza compromessi.",
+        "text3": "Ogni prodotto nel nostro assortimento è selezionato e controllato personalmente. Conosciamo i produttori, i terreni e i metodi. Perché per noi non conta la quantità, ma la qualità – esattamente come la conosciamo da casa.",
+        "quote": "Per noi, ogni bottiglia è un pezzo di casa.",
+        "quoteAuthor": "— Giuseppe Stanga, Fondatore",
+        "galleryAlt": "Impressioni dall'Italia",
+        "qualityTitle": "Promessa di Qualità",
+        "badge1": "Spremuto a freddo sotto i 27 °C",
+        "badge2": "Acidità 0,38–0,41%",
+        "badge3": "Spremuto entro 24h",
+        "badge4": "Certificato IGP",
+        "badge5": "Senza additivi",
+        "badge6": "100% Italia"
+    },
+    "contactPage": {
+        "heroTitle": "Contatto",
+        "heroText": "Siamo lieti di ricevere il vostro messaggio – che si tratti di un ordine, una domanda o semplicemente un \"Buongiorno\"!",
+        "emailLabel": "Email",
+        "addressLabel": "Indirizzo",
+        "name": "Nome",
+        "email": "Email",
+        "subject": "Oggetto",
+        "message": "Messaggio",
+        "send": "Invia Messaggio"
+    },
+    "recipesPage": {
+        "heroTitle": "Ricette & Magazine",
+        "heroText": "Ispirazione, conoscenza e ricette sulla cucina italiana e i nostri prodotti.",
+        "comingSoon": "Altre ricette e articoli in arrivo presto. Iscriviti alla nostra newsletter per non perdere le novità!",
+        "article1": { "title": "Come riconoscere un buon olio d'oliva?", "category": "Conoscenza dell'Olio", "time": "5 min." },
+        "article2": { "title": "Cosa significa davvero Extra Vergine?", "category": "Conoscenza dell'Olio", "time": "4 min." },
+        "article3": { "title": "La corretta conservazione dell'olio d'oliva", "category": "Conoscenza dell'Olio", "time": "3 min." },
+        "article4": { "title": "Bruschetta Classica", "category": "Antipasti", "time": "15 min." },
+        "article5": { "title": "Pasta Aglio e Olio", "category": "Primi Piatti", "time": "20 min." },
+        "article6": { "title": "Quale vino abbinare a quale piatto?", "category": "Conoscenza del Vino", "time": "6 min." }
+    },
+    "spicesPage": {
+        "newBadge": "Novità nel Catalogo",
+        "heroTitle": "Spezie",
+        "heroText": "Autentiche miscele di spezie italiane – selezionate a mano e perfettamente bilanciate per la vera cucina italiana. Ogni miscela semplifica la preparazione e porta il sapore dell'Italia direttamente a tavola.",
+        "priceLine": "Tutte le spezie: 100 g – € 7,00 (€ 70,00/kg) · Conservare in luogo fresco e asciutto",
+        "ingredientsLabel": "Ingredienti",
+        "preparationLabel": "Preparazione",
+        "tipSubtitle": "Il Nostro Consiglio",
+        "tipTitle": "Combinazione Perfetta con il Nostro Olio d'Oliva",
+        "tipText": "Le nostre miscele di spezie sprigionano il loro pieno aroma in combinazione con un olio extravergine d'oliva di alta qualità. Per i migliori risultati, consigliamo il nostro olio d'oliva Aura o Vela.",
+        "categoryPasta": "Pasta",
+        "categorySalads": "Insalate & Verdure",
+        "categoryMeat": "Carne & Grill",
+        "categoryPizza": "Pizza & Pane"
+    },
+    "flavorProfile": {
+        "title": "Profilo di sapore",
+        "intensity": "Intensità",
+        "fruitiness": "Fruttato",
+        "spiciness": "Piccantezza",
+        "bitterness": "Amarezza",
+        "notes": "Note di sapore:"
+    }
+}
