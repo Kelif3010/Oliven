@@ -1,9 +1,12 @@
+import { Link } from "react-router-dom";
 import { motion } from "framer-motion";
 import { useTranslation } from "react-i18next";
+import { ArrowRight } from "lucide-react";
+import { Button } from "@/components/ui/button";
 import { wines, formatPrice, type Product } from "@/data/products";
 import vineyardImg from "@/assets/vineyard.jpg";
 
-const WineCard = ({ wine }: { wine: Product }) => {
+const WineCard = ({ wine, index }: { wine: Product; index: number }) => {
   const { t } = useTranslation();
 
   return (
@@ -11,53 +14,44 @@ const WineCard = ({ wine }: { wine: Product }) => {
       initial={{ opacity: 0, y: 20 }}
       whileInView={{ opacity: 1, y: 0 }}
       viewport={{ once: true }}
-      className="bg-card rounded-2xl border border-border overflow-hidden"
+      transition={{ delay: (index % 3) * 0.1 }}
+      className="group bg-card rounded-2xl border border-border overflow-hidden hover:shadow-xl transition-all duration-500"
     >
-      <div className="grid grid-cols-1 md:grid-cols-2">
-        <div className="aspect-square md:aspect-auto bg-muted">
-          <img src={vineyardImg} alt={t(wine.name)} className="w-full h-full object-cover" />
+      <div className="aspect-square overflow-hidden bg-muted">
+        <img
+          src={vineyardImg}
+          alt={t(wine.name)}
+          className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700"
+        />
+      </div>
+      <div className="p-6">
+        <div className="flex gap-2 mb-2 flex-wrap">
+          {wine.wineType && (
+            <span className="text-xs px-2 py-0.5 bg-primary/10 text-primary rounded-full font-medium">
+              {t(wine.wineType)}
+            </span>
+          )}
+          {wine.year && (
+            <span className="text-xs px-2 py-0.5 bg-muted text-muted-foreground rounded-full">
+              {t('winesPage.vintage')} {wine.year}
+            </span>
+          )}
         </div>
-        <div className="p-6 md:p-8">
-          <div className="flex items-start justify-between mb-1">
-            <div>
-              <p className="text-xs text-muted-foreground uppercase tracking-wider">{t(wine.origin)}</p>
-              <h3 className="font-serif text-2xl md:text-3xl font-bold text-foreground">{t(wine.name)}</h3>
-              {wine.subtitle && <p className="text-muted-foreground text-sm">{t(wine.subtitle)}</p>}
-            </div>
-            <p className="font-serif text-2xl font-bold text-foreground">{formatPrice(wine.price!)}</p>
-          </div>
-
-          <div className="flex flex-wrap gap-2 my-4 text-xs text-muted-foreground">
-            {wine.wineType && <span className="px-2.5 py-1 bg-muted rounded-full">{t(wine.wineType)}</span>}
-            {wine.year && <span className="px-2.5 py-1 bg-muted rounded-full">{t('winesPage.vintage')} {wine.year}</span>}
-            {wine.alcohol && <span className="px-2.5 py-1 bg-muted rounded-full">{wine.alcohol}</span>}
-            <span className="px-2.5 py-1 bg-muted rounded-full">{wine.volume}</span>
-          </div>
-
-          {wine.grape && (
-            <p className="text-sm text-muted-foreground mb-3">
-              <span className="font-medium text-foreground">{t('winesPage.grape')}</span> {t(wine.grape)}
-            </p>
-          )}
-
-          <p className="text-sm text-muted-foreground leading-relaxed mb-4">{t(wine.description)}</p>
-
-          {wine.pairings && (
-            <p className="text-sm text-muted-foreground mb-3">
-              <span className="font-medium text-foreground">{t('winesPage.pairings')}</span> {t(wine.pairings)}
-            </p>
-          )}
-          {wine.servingTip && (
-            <p className="text-sm text-muted-foreground">
-              <span className="font-medium text-foreground">{t('winesPage.serving')}</span> {t(wine.servingTip)}
-            </p>
-          )}
-
-          {wine.discountPrice && (
-            <div className="mt-4 p-3 bg-primary/5 rounded-lg text-sm">
-              <span className="font-medium text-primary">{wine.discountNote ? t(wine.discountNote) : ''}: {formatPrice(wine.discountPrice)} {t('winesPage.perBottle')}</span>
-            </div>
-          )}
+        <p className="text-xs text-muted-foreground uppercase tracking-widest mb-1">{t(wine.origin)}</p>
+        <h3 className="font-serif text-xl font-bold text-foreground mb-1">{t(wine.name)}</h3>
+        {wine.subtitle && (
+          <p className="text-sm text-muted-foreground mb-2">{t(wine.subtitle)}</p>
+        )}
+        <p className="text-sm text-muted-foreground leading-relaxed mb-4 line-clamp-2">
+          {t(wine.shortDescription)}
+        </p>
+        <div className="flex items-center justify-between">
+          <p className="font-serif text-xl font-bold text-foreground">{formatPrice(wine.price!)}</p>
+          <Button asChild variant="warm" size="sm">
+            <Link to={`/weine/${wine.id}`}>
+              {t('common.showDetails')} <ArrowRight className="h-3.5 w-3.5 ml-1" />
+            </Link>
+          </Button>
         </div>
       </div>
     </motion.div>
@@ -80,9 +74,11 @@ const WinesPage = () => {
         </div>
       </section>
 
-      <section className="py-16 lg:py-24">
-        <div className="container mx-auto px-4 space-y-10">
-          {wines.map(w => <WineCard key={w.id} wine={w} />)}
+      <section className="py-16 lg:py-20">
+        <div className="container mx-auto px-4">
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+            {wines.map((w, i) => <WineCard key={w.id} wine={w} index={i} />)}
+          </div>
         </div>
       </section>
     </>

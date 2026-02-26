@@ -1,79 +1,49 @@
+import { Link } from "react-router-dom";
 import { motion } from "framer-motion";
 import { useTranslation } from "react-i18next";
+import { ArrowRight } from "lucide-react";
+import { Button } from "@/components/ui/button";
 import { oliveOils, vinegars, formatPrice, type Product } from "@/data/products";
-import FlavorProfile from "@/components/products/FlavorProfile";
 import oliveOilImg from "@/assets/olive-oil-bottles.jpg";
 import heroImg from "@/assets/hero-olive-grove.jpg";
 
-const ProductDetail = ({ product }: { product: Product }) => {
+const ProductCard = ({ product, index }: { product: Product; index: number }) => {
   const { t } = useTranslation();
+  const priceDisplay = product.sizes
+    ? `ab ${formatPrice(product.sizes[0].price)}`
+    : formatPrice(product.price!);
 
   return (
     <motion.div
       initial={{ opacity: 0, y: 20 }}
       whileInView={{ opacity: 1, y: 0 }}
       viewport={{ once: true }}
-      className="bg-card rounded-2xl border border-border overflow-hidden"
+      transition={{ delay: (index % 3) * 0.1 }}
+      className="group bg-card rounded-2xl border border-border overflow-hidden hover:shadow-xl transition-all duration-500"
     >
-      <div className="grid grid-cols-1 md:grid-cols-2">
-        <div className="aspect-square overflow-hidden bg-muted/20">
-          <img src={product.image || oliveOilImg} alt={t(product.name)} className="w-full h-full object-cover" />
-        </div>
-        <div className="p-6 md:p-8 flex flex-col justify-center">
-          <p className="text-xs text-muted-foreground uppercase tracking-wider mb-1">{t(product.origin)}</p>
-          <h3 className="font-serif text-2xl md:text-3xl font-bold text-foreground mb-1">{t(product.name)}</h3>
-          {product.subtitle && <p className="text-muted-foreground mb-3">{t(product.subtitle)}</p>}
-
-          {product.badges && (
-            <div className="flex flex-wrap gap-2 mb-4">
-              {product.badges.map(b => (
-                <span key={b} className="text-xs px-2.5 py-1 rounded-full bg-primary/10 text-primary font-medium">{t(b)}</span>
-              ))}
-            </div>
-          )}
-
-          <p className="text-muted-foreground text-sm leading-relaxed mb-5">{t(product.description)}</p>
-
-          {product.flavor && <div className="mb-5"><FlavorProfile flavor={product.flavor} /></div>}
-
-          {product.pairings && (
-            <p className="text-sm text-muted-foreground mb-5">
-              <span className="font-medium text-foreground">{t('oliveOilPage.pairings')}</span> {t(product.pairings)}
-            </p>
-          )}
-
-          {product.ingredients && (
-            <p className="text-sm text-muted-foreground mb-5">
-              <span className="font-medium text-foreground">{t('oliveOilPage.ingredients')}</span> {t(product.ingredients)}
-            </p>
-          )}
-
-          {/* Pricing */}
-          <div className="border-t border-border pt-4">
-            {product.sizes ? (
-              <div className="space-y-2">
-                {product.sizes.map(s => (
-                  <div key={s.label} className="flex justify-between items-center">
-                    <span className="text-sm text-foreground">{s.label}</span>
-                    <div className="text-right">
-                      <span className="font-semibold text-foreground">{formatPrice(s.price)}</span>
-                      <span className="text-xs text-muted-foreground ml-2">({formatPrice(s.pricePerLiter)}{t('oliveOilPage.perLiter')})</span>
-                    </div>
-                  </div>
-                ))}
-              </div>
-            ) : (
-              <div className="flex justify-between items-center">
-                <span className="text-sm text-foreground">{product.volume}</span>
-                <div>
-                  <span className="font-semibold text-foreground text-lg">{formatPrice(product.price!)}</span>
-                  {product.pricePerLiter && (
-                    <span className="text-xs text-muted-foreground ml-2">({formatPrice(product.pricePerLiter)}{t('oliveOilPage.perLiter')})</span>
-                  )}
-                </div>
-              </div>
-            )}
-          </div>
+      <div className="aspect-square overflow-hidden bg-muted/20">
+        <img
+          src={product.image || oliveOilImg}
+          alt={t(product.name)}
+          className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700"
+        />
+      </div>
+      <div className="p-6">
+        <p className="text-xs text-muted-foreground uppercase tracking-widest mb-1">{t(product.origin)}</p>
+        <h3 className="font-serif text-xl font-bold text-foreground mb-1">{t(product.name)}</h3>
+        {product.subtitle && (
+          <p className="text-sm text-muted-foreground mb-2">{t(product.subtitle)}</p>
+        )}
+        <p className="text-sm text-muted-foreground leading-relaxed mb-4 line-clamp-2">
+          {t(product.shortDescription)}
+        </p>
+        <div className="flex items-center justify-between">
+          <p className="font-serif text-xl font-bold text-foreground">{priceDisplay}</p>
+          <Button asChild variant="warm" size="sm">
+            <Link to={`/olivenoel-essig/${product.id}`}>
+              {t('common.showDetails')} <ArrowRight className="h-3.5 w-3.5 ml-1" />
+            </Link>
+          </Button>
         </div>
       </div>
     </motion.div>
@@ -108,18 +78,26 @@ const OliveOilPage = () => {
       </section>
 
       {/* Olivenöle */}
-      <section className="py-16 lg:py-24">
-        <div className="container mx-auto px-4 space-y-10">
-          <h2 className="font-serif text-2xl md:text-3xl font-bold text-foreground">{t('oliveOilPage.sectionOils')}</h2>
-          {oliveOils.map(p => <ProductDetail key={p.id} product={p} />)}
+      <section className="py-16 lg:py-20">
+        <div className="container mx-auto px-4">
+          <h2 className="font-serif text-2xl md:text-3xl font-bold text-foreground mb-10">
+            {t('oliveOilPage.sectionOils')}
+          </h2>
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+            {oliveOils.map((p, i) => <ProductCard key={p.id} product={p} index={i} />)}
+          </div>
         </div>
       </section>
 
       {/* Essig */}
-      <section className="py-16 lg:py-24 bg-card">
-        <div className="container mx-auto px-4 space-y-10">
-          <h2 className="font-serif text-2xl md:text-3xl font-bold text-foreground">{t('oliveOilPage.sectionVinegar')}</h2>
-          {vinegars.map(p => <ProductDetail key={p.id} product={p} />)}
+      <section className="py-16 lg:py-20 bg-card">
+        <div className="container mx-auto px-4">
+          <h2 className="font-serif text-2xl md:text-3xl font-bold text-foreground mb-10">
+            {t('oliveOilPage.sectionVinegar')}
+          </h2>
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+            {vinegars.map((p, i) => <ProductCard key={p.id} product={p} index={i} />)}
+          </div>
         </div>
       </section>
     </>

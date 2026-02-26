@@ -9,6 +9,7 @@ import Index from "./pages/Index";
 import OliveOilPage from "./pages/OliveOilPage";
 import WinesPage from "./pages/WinesPage";
 import SpiritsPage from "./pages/SpiritsPage";
+import ProductDetailPage from "./pages/ProductDetailPage";
 import OurStory from "./pages/OurStory";
 import GiftSets from "./pages/GiftSets";
 import Recipes from "./pages/Recipes";
@@ -42,8 +43,11 @@ const App = () => (
           <Routes>
             <Route path="/" element={<Index />} />
             <Route path="/olivenoel-essig" element={<OliveOilPage />} />
+            <Route path="/olivenoel-essig/:id" element={<ProductDetailPage />} />
             <Route path="/weine" element={<WinesPage />} />
+            <Route path="/weine/:id" element={<ProductDetailPage />} />
             <Route path="/spirituosen" element={<SpiritsPage />} />
+            <Route path="/spirituosen/:id" element={<ProductDetailPage />} />
             <Route path="/unsere-geschichte" element={<OurStory />} />
             <Route path="/geschenksets" element={<GiftSets />} />
             <Route path="/rezepte" element={<Recipes />} />

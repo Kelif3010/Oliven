@@ -388,5 +388,14 @@
         "spiciness": "Spiciness",
         "bitterness": "Bitterness",
         "notes": "Flavor notes:"
+    },
+    "common": {
+        "back": "Back",
+        "backTo": "Back to",
+        "inquire": "Inquire now",
+        "inquireSubject": "Inquiry",
+        "showDetails": "View details",
+        "pricing": "Price & Sizes",
+        "productNotFound": "Product not found."
     }
 }

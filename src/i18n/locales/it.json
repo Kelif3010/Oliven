@@ -388,5 +388,14 @@
         "spiciness": "Piccantezza",
         "bitterness": "Amarezza",
         "notes": "Note di sapore:"
+    },
+    "common": {
+        "back": "Indietro",
+        "backTo": "Torna a",
+        "inquire": "Richiedi ora",
+        "inquireSubject": "Richiesta",
+        "showDetails": "Visualizza dettagli",
+        "pricing": "Prezzo & Formati",
+        "productNotFound": "Prodotto non trovato."
     }
 }

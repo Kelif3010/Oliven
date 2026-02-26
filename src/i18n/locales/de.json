@@ -388,5 +388,14 @@
     "spiciness": "Schärfe/Pikanz",
     "bitterness": "Bitterkeit",
     "notes": "Geschmacksnoten:"
+  },
+  "common": {
+    "back": "Zurück",
+    "backTo": "Zurück zu",
+    "inquire": "Jetzt anfragen",
+    "inquireSubject": "Anfrage",
+    "showDetails": "Details anzeigen",
+    "pricing": "Preis & Größen",
+    "productNotFound": "Produkt nicht gefunden."
   }
 }
